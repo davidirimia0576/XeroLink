@@ -23,3 +23,6 @@ Minecraft: `/link`, `/linked`, `/unlink`.
 Discord (in the configured channel): `/link code:<code>`, `/unlink`.
 
 Codes expire after five minutes by default, are one-use, and each Minecraft UUID and Discord user ID can only be linked once. Links are stored in `plugins/XeroLink/links.db`.
+
+
+Build workflow is configured to run automatically whenever changes are pushed to the `main` branch.
