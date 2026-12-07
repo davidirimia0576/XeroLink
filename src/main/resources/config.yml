@@ -1,0 +1,9 @@
+discord:
+  # Keep your bot token private. Never commit a real token to GitHub.
+  bot-token: "PASTE_BOT_TOKEN_HERE"
+  guild-id: "PASTE_DISCORD_SERVER_ID_HERE"
+  commands-channel-id: "PASTE_COMMANDS_CHANNEL_ID_HERE"
+
+linking:
+  code-length: 18
+  code-expiry-seconds: 300
